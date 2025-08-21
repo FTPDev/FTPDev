@@ -1,14 +1,13 @@
 # 👋 Hola, soy Franco Tardones  
 
-**Desarrollador Backend | Arquitectura de Software | Procesamiento de Datos Geoespaciales**
+**Desarrollador FullStack | Arquitectura de Software | Procesamiento de Datos Geoespaciales | Desarrollador Unity3D**
 
 ---
 
 ## 🧑‍💻 Sobre mí
-Soy desarrollador de software con +7 años de experiencia en **backend, APIs y monitoreo de redes**, además de proyectos en **VR/AR con Unity3D**.  
-Actualmente trabajo en soluciones de **detección de incendios y procesamiento de datos geoespaciales**.  
-Me apasiona diseñar sistemas escalables, con **buenas prácticas de arquitectura, despliegue en la nube y DevOps**.
-
+Soy un desarrollador de software con mas de 7 años de experiencia en distintos frentes.
+He trabajado 4 años en desarrollo de aplicaciones AR/VR y video juegos.
+Los otros 3 años los he trabajado en materia web hasta alcanzar el nivel de un Full Stack
 ---
 
 ## 🚀 Tecnologías principales
@@ -19,6 +18,10 @@ Me apasiona diseñar sistemas escalables, con **buenas prácticas de arquitectur
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white)
+![VRTK](https://img.shields.io/badge/VRTK-Virtual%20Reality%20Toolkit-0066ff?style=for-the-badge&logo=virtual-reality&logoColor=white)
+![Frontend](https://img.shields.io/badge/Frontend-React%20%7C%20HTML%20%7C%20CSS%20%7C%20JS-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![FullStack](https://img.shields.io/badge/FullStack-Python%20%7C%20JS%20%7C%20React%20%7C%20SQL-4CAF50?style=for-the-badge&logo=vercel&logoColor=white)
 
 ---
 
