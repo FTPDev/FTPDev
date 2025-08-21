@@ -5,6 +5,7 @@
 ---
 
 ## 🧑‍💻 Sobre mí
+
 Soy un desarrollador de software con mas de 7 años de experiencia en distintos frentes.
 He trabajado 4 años en desarrollo de aplicaciones AR/VR y video juegos.
 Los otros 3 años los he trabajado en materia web hasta alcanzar el nivel de un Full Stack
