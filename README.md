@@ -36,14 +36,8 @@ Me apasiona diseñar sistemas escalables, con **buenas prácticas de arquitectur
 ---
 
 ## 📊 Estadísticas
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=FTPDev&show_icons=true&theme=radical)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=FTPDev&show_icons=true&theme=radical)  
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=FTPDev&layout=compact&theme=radical)
-
----
-
-## 🌐 Encuéntrame en:
-- [LinkedIn](https://www.linkedin.com/in/francotardones/)  
-- [Portafolio web](https://tusitio.com)  
 
 ---
 ✨ Gracias por visitar mi perfil ✨
